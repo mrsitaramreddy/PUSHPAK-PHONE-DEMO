@@ -1,0 +1,245 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#f7f8f4" />
+    <meta name="description" content="PUSHPAK connects goods, buyers, sellers and transporters. Explore our interactive logistics marketplace demo." />
+    <title>PUSHPAK — Every Load Matters</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <svg class="icon-library" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+      <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14M13 5l7 7-7 7" /></symbol>
+      <symbol id="i-home" viewBox="0 0 24 24"><path d="m3 10 9-7 9 7v10a1 1 0 0 1-1 1h-6v-7h-4v7H4a1 1 0 0 1-1-1V10Z" /></symbol>
+      <symbol id="i-user" viewBox="0 0 24 24"><circle cx="12" cy="8" r="4" /><path d="M4 21a8 8 0 0 1 16 0" /></symbol>
+      <symbol id="i-up-right" viewBox="0 0 24 24"><path d="M7 17 17 7M8 7h9v9" /></symbol>
+      <symbol id="i-pin" viewBox="0 0 24 24"><path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0Z" /><circle cx="12" cy="10" r="2.5" /></symbol>
+      <symbol id="i-box" viewBox="0 0 24 24"><path d="m12 3 9 5-9 5-9-5 9-5Z" /><path d="m3 8 9 5 9-5M3 8v9l9 5 9-5V8M12 13v9" /></symbol>
+      <symbol id="i-truck" viewBox="0 0 24 24"><path d="M3 6h11v11H3zM14 10h4l3 3v4h-7" /><circle cx="7.5" cy="18" r="1.8" /><circle cx="17.5" cy="18" r="1.8" /></symbol>
+      <symbol id="i-route" viewBox="0 0 24 24"><circle cx="6" cy="6" r="2.5" /><circle cx="18" cy="18" r="2.5" /><path d="M8 6h5a3 3 0 0 1 3 3v2M16 18h-5a3 3 0 0 1-3-3v-2" /></symbol>
+      <symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 22s8-4 8-11V5l-8-3-8 3v6c0 7 8 11 8 11Z" /><path d="m9 12 2 2 4-4" /></symbol>
+      <symbol id="i-spark" viewBox="0 0 24 24"><path d="m12 3 1.7 5.3L19 10l-5.3 1.7L12 17l-1.7-5.3L5 10l5.3-1.7L12 3Z" /><path d="m19 16 .8 2.2L22 19l-2.2.8L19 22l-.8-2.2L16 19l2.2-.8L19 16Z" /></symbol>
+      <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16" /></symbol>
+      <symbol id="i-close" viewBox="0 0 24 24"><path d="m6 6 12 12M18 6 6 18" /></symbol>
+      <symbol id="i-check" viewBox="0 0 24 24"><path d="m5 12 4 4L19 6" /></symbol>
+      <symbol id="i-leaf" viewBox="0 0 24 24"><path d="M20 4c-8 0-14 4-14 11a5 5 0 0 0 5 5c7 0 11-6 9-16Z" /><path d="M4 21c3-5 7-8 12-11" /></symbol>
+      <symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9" /><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18" /></symbol>
+      <symbol id="i-lock" viewBox="0 0 24 24"><rect x="4" y="10" width="16" height="11" rx="2" /><path d="M8 10V7a4 4 0 1 1 8 0v3" /></symbol>
+      <symbol id="i-mail" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2" /><path d="m3 7 9 6 9-6" /></symbol>
+      <symbol id="i-phone" viewBox="0 0 24 24"><path d="M6 3h12v18H6z" /><path d="M10 18h4" /></symbol>
+      <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9" /><path d="M12 7v5l3 2" /></symbol>
+      <symbol id="i-chat" viewBox="0 0 24 24"><path d="M20 11.5a7.5 7.5 0 0 1-8 7.5 8 8 0 0 1-3.8-.9L4 20l1.3-3.5A7.2 7.2 0 0 1 4 12c0-4.1 3.6-7 8-7s8 2.4 8 6.5Z" /><path d="M8 12h.01M12 12h.01M16 12h.01" /></symbol>
+    </svg>
+
+    <div class="demo-strip">
+      <span><span class="status-dot"></span> INTERACTIVE DEMO · ANDHRA PRADESH</span>
+      <span class="demo-strip-note">Sample listings · No real bookings or payments</span>
+    </div>
+
+    <header class="site-header">
+      <a class="brand" href="#home" aria-label="PUSHPAK home">
+        <span class="brand-mark"><svg class="icon"><use href="#i-route"></use></svg></span>
+        <span class="brand-word">PUSHPAK<span class="brand-period">.</span><small>LOGISTICS &amp; TRADE</small></span>
+      </a>
+      <button class="mobile-menu-button icon-button" id="mobile-menu-button" aria-label="Open navigation" aria-expanded="false"><svg class="icon"><use href="#i-menu"></use></svg></button>
+      <nav class="main-nav" id="main-nav" aria-label="Main navigation">
+        <a href="#marketplace">Marketplace</a>
+        <a href="#transport">Transport</a>
+        <a href="#loads">Return loads</a>
+        <a href="#how-it-works">How it works</a>
+        <a href="#about">About</a>
+      </nav>
+      <div class="header-actions">
+        <button class="header-signin" data-open-auth="login">Sign in</button>
+        <button class="button button-dark button-small" data-open-auth="signup">Join PUSHPAK <svg class="icon"><use href="#i-up-right"></use></svg></button>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero section-shell" id="home">
+        <div class="hero-copy">
+          <div class="eyebrow"><span class="eyebrow-line"></span> GOODS, PEOPLE &amp; THE ROAD BETWEEN</div>
+          <h1>Move goods.<br /><em>Move forward.</em></h1>
+          <p class="hero-lede">A simpler way to find what you need, move what you sell, and help every truck find its next load.</p>
+          <div class="hero-actions">
+            <a class="button button-green" href="#marketplace">Explore marketplace <svg class="icon"><use href="#i-arrow"></use></svg></a>
+            <button class="button button-outline" data-open-auth="signup" data-role="transporter"><span class="play-mark">↗</span> Join as a transporter</button>
+          </div>
+          <div class="hero-proof">
+            <div class="avatar-stack" aria-hidden="true"><span>RK</span><span>SM</span><span>AV</span><span>+</span></div>
+            <div><strong>Built around real journeys</strong><small>For growers, buyers &amp; transporters</small></div>
+          </div>
+        </div>
+        <div class="hero-visual">
+          <div class="hero-photo-frame">
+            <img class="hero-photo" src="https://images.unsplash.com/photo-1730189695336-9976f883421c?auto=format&fit=crop&w=1500&q=85" alt="Freight truck carrying goods along a mountain road" />
+            <div class="photo-gradient"></div>
+            <div class="hero-photo-label"><span class="live-pulse"></span> THE ROAD AHEAD</div>
+            <div class="hero-photo-caption">Every journey<br /><strong>has a next load.</strong></div>
+          </div>
+          <div class="route-card float-card">
+            <div class="route-card-top"><span class="tiny-label">RETURN LOAD MATCH</span><span class="match-score">98% match</span></div>
+            <div class="route-points"><div class="route-point"><span class="route-dot from"></span><span><small>DELIVERED IN</small><strong>Hyderabad</strong></span></div><div class="route-line"></div><div class="route-point"><span class="route-dot to"></span><span><small>AVAILABLE LOAD</small><strong>Vijayawada <b>· 275 km</b></strong></span></div></div>
+            <div class="route-card-bottom"><span>Rice · 8 tonnes</span><strong>₹12,500 <small>estimated</small></strong></div>
+          </div>
+          <div class="hero-stamp"><span>ONE PLATFORM</span><b>↘</b><span>MANY POSSIBILITIES</span></div>
+        </div>
+        <div class="hero-bottom-note"><span>01 / 04</span><span class="bottom-note-line"></span><span>LOGISTICS, WITH PEOPLE AT THE CENTRE</span></div>
+      </section>
+
+      <section class="ticker" aria-label="PUSHPAK services"><div class="ticker-track"><span>FIND GOODS</span><i>✳</i><span>BOOK TRANSPORT</span><i>✳</i><span>FIND A RETURN LOAD</span><i>✳</i><span>GROW TOGETHER</span><i>✳</i><span>FIND GOODS</span><i>✳</i><span>BOOK TRANSPORT</span><i>✳</i><span>FIND A RETURN LOAD</span><i>✳</i><span>GROW TOGETHER</span><i>✳</i></div></section>
+
+      <section class="section-shell action-section">
+        <div class="section-kicker">START WHERE YOU ARE</div>
+        <div class="action-grid">
+          <button class="action-card action-card-green" data-scroll-to="marketplace"><span class="action-icon"><svg class="icon"><use href="#i-box"></use></svg></span><span class="action-card-index">01</span><strong>Buy goods</strong><small>Find trusted products from local sellers.</small><span class="action-arrow"><svg class="icon"><use href="#i-arrow"></use></svg></span></button>
+          <button class="action-card action-card-sand" data-open-action="sell"><span class="action-icon"><svg class="icon"><use href="#i-leaf"></use></svg></span><span class="action-card-index">02</span><strong>Sell goods</strong><small>Bring your harvest or products to buyers.</small><span class="action-arrow"><svg class="icon"><use href="#i-arrow"></use></svg></span></button>
+          <button class="action-card action-card-blue" data-open-action="transport"><span class="action-icon"><svg class="icon"><use href="#i-truck"></use></svg></span><span class="action-card-index">03</span><strong>Book transport</strong><small>Find the right vehicle for your cargo.</small><span class="action-arrow"><svg class="icon"><use href="#i-arrow"></use></svg></span></button>
+          <button class="action-card action-card-cream" data-scroll-to="loads"><span class="action-icon"><svg class="icon"><use href="#i-route"></use></svg></span><span class="action-card-index">04</span><strong>Find a load</strong><small>Give your truck a better return journey.</small><span class="action-arrow"><svg class="icon"><use href="#i-arrow"></use></svg></span></button>
+        </div>
+      </section>
+
+      <section class="market-section" id="marketplace">
+        <div class="section-shell">
+          <div class="section-heading-row">
+            <div><div class="section-kicker">PUSHPAK TRADE <span class="kicker-mark">↗</span></div><h2>Good things,<br /><em>closer to home.</em></h2></div>
+            <div class="heading-aside"><p>Discover products from farmers, makers and businesses. Sample listings show how the marketplace could work.</p><button class="text-link" data-open-action="sell">List your goods <svg class="icon"><use href="#i-arrow"></use></svg></button></div>
+          </div>
+          <div class="market-toolbar"><div class="filter-pills" role="group" aria-label="Filter products"><button class="filter-pill active" data-filter="All">All goods <span>06</span></button><button class="filter-pill" data-filter="Grains">Grains</button><button class="filter-pill" data-filter="Produce">Produce</button><button class="filter-pill" data-filter="Materials">Materials</button></div><button class="sort-button" id="sort-products">Newest first <span>⌄</span></button></div>
+          <div class="product-grid" id="product-grid" aria-live="polite"></div>
+          <div class="market-foot"><span><span class="mini-dot"></span> DEMO MARKETPLACE · SAMPLE INVENTORY</span><button class="button button-outline" data-open-action="sell">Have something to sell? <svg class="icon"><use href="#i-arrow"></use></svg></button></div>
+        </div>
+      </section>
+
+      <section class="transport-section" id="transport">
+        <div class="transport-photo"><img src="https://images.unsplash.com/photo-1558318830-853081b6bb6e?auto=format&fit=crop&w=1300&q=85" alt="Cargo containers stacked at a busy shipping terminal" loading="lazy" /><div class="transport-photo-overlay"></div><span class="photo-side-label">PUSHPAK MOVE · THE NETWORK IN MOTION</span><div class="photo-big-number">02<small> / MOVE</small></div></div>
+        <div class="transport-copy">
+          <div class="section-kicker">PUSHPAK MOVE <span class="kicker-mark">↗</span></div>
+          <h2>Less empty road.<br /><em>More possibility.</em></h2>
+          <p>Find available vehicles for your goods, or discover a verified load headed in your direction. One good match can make a whole journey work harder.</p>
+          <div class="transport-features"><div><span class="feature-check"><svg class="icon"><use href="#i-check"></use></svg></span><span><strong>Choose with clarity</strong><small>See capacity, route and timing at a glance.</small></span></div><div><span class="feature-check"><svg class="icon"><use href="#i-check"></use></svg></span><span><strong>Keep the journey visible</strong><small>Follow a simple booking and delivery timeline.</small></span></div><div><span class="feature-check"><svg class="icon"><use href="#i-check"></use></svg></span><span><strong>Make the return count</strong><small>Spot compatible loads near your destination.</small></span></div></div>
+          <div class="transport-actions"><button class="button button-dark" data-open-action="transport">Find a vehicle <svg class="icon"><use href="#i-arrow"></use></svg></button><button class="button button-text" data-scroll-to="loads">Browse available loads <svg class="icon"><use href="#i-arrow"></use></svg></button></div>
+          <div class="mini-route-map"><div class="map-route"><span class="map-city">RAJAHMUNDRY</span><span class="map-dashes"></span><svg class="icon"><use href="#i-truck"></use></svg><span class="map-dashes"></span><span class="map-city">HYDERABAD</span></div><div class="map-meta"><span>Illustrative route</span><span>↔ Return-load suggestions</span></div></div>
+        </div>
+      </section>
+
+      <section class="loads-section section-shell" id="loads">
+        <div class="loads-heading"><div><div class="section-kicker">THE NEXT JOURNEY <span class="kicker-mark">↗</span></div><h2>Loads going<br /><em>your way.</em></h2></div><div class="loads-heading-aside"><p>Sample routes help you see how matching a truck with a return load could work.</p><div class="online-note"><span class="status-dot"></span> ROUTE BOARD PREVIEW</div></div></div>
+        <div class="loads-board">
+          <div class="loads-board-top"><span>OPEN LOADS</span><span>ROUTE</span><span>VEHICLE</span><span>EST. FREIGHT</span><span></span></div>
+          <article class="load-row"><div class="load-company"><span class="company-avatar avatar-orange">SR</span><span><strong>Sri Lakshmi Foods</strong><small>Verified shipper <svg class="icon"><use href="#i-shield"></use></svg></small></span></div><div class="load-route"><strong>Hyderabad <i>→</i> Vijayawada</strong><small>275 km · Pickup tomorrow</small></div><div class="load-vehicle"><strong>Open truck</strong><small>8–10 tonnes</small></div><div class="load-price"><strong>₹12,500</strong><small>Negotiable · Demo</small></div><button class="load-action" data-load-route="Hyderabad to Vijayawada" aria-label="Request Hyderabad to Vijayawada load"><svg class="icon"><use href="#i-up-right"></use></svg></button></article>
+          <article class="load-row"><div class="load-company"><span class="company-avatar avatar-blue">AP</span><span><strong>Agro Producers Co-op</strong><small>Verified shipper <svg class="icon"><use href="#i-shield"></use></svg></small></span></div><div class="load-route"><strong>Guntur <i>→</i> Rajahmundry</strong><small>210 km · Pickup 20 Dec</small></div><div class="load-vehicle"><strong>Mini truck</strong><small>3–5 tonnes</small></div><div class="load-price"><strong>₹8,800</strong><small>Negotiable · Demo</small></div><button class="load-action" data-load-route="Guntur to Rajahmundry" aria-label="Request Guntur to Rajahmundry load"><svg class="icon"><use href="#i-up-right"></use></svg></button></article>
+          <article class="load-row"><div class="load-company"><span class="company-avatar avatar-green">KM</span><span><strong>Kaveri Mills</strong><small>Verified shipper <svg class="icon"><use href="#i-shield"></use></svg></small></span></div><div class="load-route"><strong>Visakhapatnam <i>→</i> Kakinada</strong><small>155 km · Pickup 21 Dec</small></div><div class="load-vehicle"><strong>Container truck</strong><small>10–14 tonnes</small></div><div class="load-price"><strong>₹10,200</strong><small>Negotiable · Demo</small></div><button class="load-action" data-load-route="Visakhapatnam to Kakinada" aria-label="Request Visakhapatnam to Kakinada load"><svg class="icon"><use href="#i-up-right"></use></svg></button></article>
+        </div>
+        <div class="load-board-footer"><span>These are illustrative listings. Availability and prices are not real.</span><button class="text-link" data-open-auth="signup" data-role="transporter">Join the transporter network <svg class="icon"><use href="#i-arrow"></use></svg></button></div>
+      </section>
+
+      <section class="how-section" id="how-it-works">
+        <div class="section-shell how-inner">
+          <div class="how-intro"><div class="section-kicker">A BETTER WAY TO CONNECT</div><h2>Simple steps.<br /><em>Stronger journeys.</em></h2><p>PUSHPAK brings a few useful parts of the goods journey together in one place.</p><button class="button button-green" data-open-auth="signup">Create your demo profile <svg class="icon"><use href="#i-arrow"></use></svg></button></div>
+          <div class="steps-grid"><article class="step-card"><span class="step-num">01</span><div class="step-illustration illustration-one"><svg class="icon"><use href="#i-box"></use></svg><span class="illustration-dot dot-a"></span><span class="illustration-dot dot-b"></span></div><h3>Tell us what you need</h3><p>Find a product, sell your goods, or share where your cargo needs to go.</p></article><article class="step-card"><span class="step-num">02</span><div class="step-illustration illustration-two"><svg class="icon"><use href="#i-route"></use></svg><span class="illustration-dot dot-c"></span><span class="illustration-dot dot-d"></span></div><h3>Find a good match</h3><p>Compare sellers, vehicles and routes with clear information.</p></article><article class="step-card"><span class="step-num">03</span><div class="step-illustration illustration-three"><svg class="icon"><use href="#i-truck"></use></svg><span class="illustration-dot dot-e"></span><span class="illustration-dot dot-f"></span></div><h3>Move it together</h3><p>Follow the booking and delivery journey in one simple view.</p></article></div>
+        </div>
+      </section>
+
+      <section class="about-section section-shell" id="about">
+        <div class="about-top"><div class="section-kicker">BUILT FOR WHAT COMES NEXT</div><div class="about-quote">“Every load matters.<br /><em>Every journey counts.</em>”</div></div>
+        <div class="about-bottom"><div class="about-photo"><img src="https://images.unsplash.com/photo-1627276229994-ac37496f7ae5?auto=format&fit=crop&w=1100&q=85" alt="Farmer standing among green rice plants" loading="lazy" /><span>GOODS BEGIN SOMEWHERE</span></div><div class="about-copy"><span class="about-index">PUSHPAK / OUR VISION</span><h2>From local roads<br />to <em>global connections.</em></h2><p>We’re imagining a technology-first logistics company that helps people find goods, move them with confidence, and connect Indian products to new markets. We start by making the next journey easier to see.</p><div class="vision-list"><div><span>01</span><strong>Connect people with goods</strong><small>Bring buyers and sellers closer.</small></div><div><span>02</span><strong>Keep trucks moving</strong><small>Help match capacity with cargo.</small></div><div><span>03</span><strong>Grow toward the world</strong><small>Build a path to fleet and exports.</small></div></div><button class="text-link" data-open-auth="signup">Be part of the journey <svg class="icon"><use href="#i-arrow"></use></svg></button></div></div>
+      </section>
+
+      <section class="closing-cta"><div class="cta-orbit orbit-one"></div><div class="cta-orbit orbit-two"></div><div class="section-shell cta-inner"><div class="section-kicker">YOUR NEXT STEP STARTS HERE</div><h2>Let’s move<br /><em>something good.</em></h2><p>Explore the demo marketplace or create a demo profile to see where PUSHPAK could take you.</p><div class="cta-actions"><button class="button button-white" data-open-auth="signup">Create your profile <svg class="icon"><use href="#i-arrow"></use></svg></button><a class="button button-ghost-white" href="#marketplace">Explore goods <svg class="icon"><use href="#i-arrow"></use></svg></a></div><div class="cta-foot"><span>GROWERS · BUYERS · TRANSPORTERS</span><span>BUILT FOR EVERY JOURNEY ↗</span></div></div></section>
+    </main>
+
+    <footer class="site-footer"><div class="section-shell footer-main"><a class="brand brand-footer" href="#home"><span class="brand-mark"><svg class="icon"><use href="#i-route"></use></svg></span><span class="brand-word">PUSHPAK<span class="brand-period">.</span><small>LOGISTICS &amp; TRADE</small></span></a><p>Connecting goods, people<br />and the road between.</p><div class="footer-links"><a href="#marketplace">Marketplace</a><a href="#transport">Transport</a><a href="#about">Our vision</a><button data-open-auth="signup">Join PUSHPAK</button></div><div class="footer-contact"><span>DEMO PROJECT</span><small>Concept experience · Andhra Pradesh</small><a href="#home">Back to top ↑</a></div></div><div class="section-shell footer-bottom"><span>© 2026 PUSHPAK · EVERY LOAD MATTERS. EVERY JOURNEY COUNTS.</span><span>INTERACTIVE DEMO · NO REAL TRANSACTIONS</span></div></footer>
+
+    <button class="assistant-button" id="assistant-button" aria-label="Open PUSHPAK assistant"><svg class="icon"><use href="#i-spark"></use></svg><span>Ask PUSHPAK</span></button>
+    <aside class="assistant-panel" id="assistant-panel" aria-label="PUSHPAK demo assistant" hidden>
+      <div class="assistant-head"><div><span class="assistant-symbol"><svg class="icon"><use href="#i-spark"></use></svg></span><span><strong>PUSHPAK assistant</strong><small>Demo guide · English</small></span></div><button class="icon-button" id="assistant-close" aria-label="Close assistant"><svg class="icon"><use href="#i-close"></use></svg></button></div>
+      <div class="assistant-messages" id="assistant-messages"><div class="assistant-message assistant-reply">Hi! I can guide you through the demo. What are you looking for today?</div></div>
+      <div class="assistant-prompts"><button data-prompt="I want to find a truck">Find a truck</button><button data-prompt="I want to sell my goods">Sell goods</button></div>
+      <form class="assistant-form" id="assistant-form"><label class="sr-only" for="assistant-input">Ask a question</label><input id="assistant-input" placeholder="Ask about goods or transport…" /><button aria-label="Send message"><svg class="icon"><use href="#i-arrow"></use></svg></button></form>
+      <p class="assistant-disclaimer">This assistant uses sample replies in the demo.</p>
+    </aside>
+
+    <div class="modal-backdrop" id="auth-modal" hidden>
+      <section class="dialog auth-dialog" role="dialog" aria-modal="true" aria-labelledby="auth-title">
+        <button class="modal-close icon-button" data-close-modal aria-label="Close"><svg class="icon"><use href="#i-close"></use></svg></button>
+        <div class="auth-art"><img src="https://images.unsplash.com/photo-1632776350300-11016768b521?auto=format&fit=crop&w=1000&q=80" alt="Fresh vegetables arranged at a market stall" loading="lazy" /><div class="auth-art-shade"></div><span class="auth-brand-note">A MARKET THAT<br /><strong>MOVES WITH YOU.</strong></span><span class="auth-art-caption">PUSHPAK · LOGISTICS &amp; TRADE</span></div>
+        <div class="auth-content"><div class="auth-topline"><span class="small-logo">P</span><span class="demo-label"><span class="status-dot"></span> DEMO ACCOUNT</span></div><h2 id="auth-title">Join the journey.</h2><p class="auth-subtitle">Create a demo profile to explore the PUSHPAK experience.</p>
+          <div class="auth-tabs" role="tablist"><button class="auth-tab active" id="signup-tab" role="tab" aria-selected="true" data-auth-tab="signup">Create account</button><button class="auth-tab" id="login-tab" role="tab" aria-selected="false" data-auth-tab="login">Sign in</button></div>
+          <form id="signup-form" class="auth-form">
+            <div class="form-two"><label>Full name<input name="fullName" autocomplete="name" placeholder="Your name" required minlength="2" /></label><label>Email address<input name="email" type="email" autocomplete="email" placeholder="you@example.com" required /></label></div>
+            <div class="form-two"><label>Phone number<div class="phone-field"><span>+91</span><input name="phone" type="tel" autocomplete="tel-national" inputmode="numeric" placeholder="10-digit mobile number" pattern="[0-9]{10}" maxlength="10" required /></div></label><label>I’m joining as<select name="role"><option value="buyer">Buyer</option><option value="seller">Seller / farmer</option><option value="transporter">Transporter</option><option value="business">Business / exporter</option></select></label></div>
+            <div class="form-two"><label>Password<input name="password" type="password" autocomplete="new-password" placeholder="At least 8 characters" minlength="8" required /></label><label>Confirm password<input name="confirmPassword" type="password" autocomplete="new-password" placeholder="Re-enter password" minlength="8" required /></label></div>
+            <div class="otp-row" id="otp-row" hidden><label>Demo OTP<input name="otp" type="text" inputmode="numeric" pattern="[0-9]{6}" maxlength="6" placeholder="6-digit code" autocomplete="one-time-code" /></label><span class="otp-hint" id="otp-hint"></span></div>
+            <p class="auth-notice"><svg class="icon"><use href="#i-lock"></use></svg> Demo only. No real SMS or account is created. Don’t use a real password.</p>
+            <div class="auth-form-actions"><button class="button button-outline button-full" type="button" id="send-otp">Send demo OTP</button><button class="button button-green button-full" type="submit" id="create-account-button">Create demo account <svg class="icon"><use href="#i-arrow"></use></svg></button></div>
+            <p class="form-footnote" id="auth-feedback" aria-live="polite">A demo code appears here when you request it.</p>
+          </form>
+          <form id="login-form" class="auth-form" hidden>
+            <label>Email or phone number<input name="identifier" autocomplete="username" placeholder="you@example.com or 10-digit phone" required /></label>
+            <label>Password<input name="password" type="password" autocomplete="current-password" placeholder="Enter any demo password" required /></label>
+            <p class="auth-notice"><svg class="icon"><use href="#i-lock"></use></svg> Demo sign-in only. Your password is not checked or saved.</p>
+            <button class="button button-green button-full" type="submit">Continue in demo <svg class="icon"><use href="#i-arrow"></use></svg></button>
+            <p class="form-footnote" aria-live="polite">Use any non-empty details to preview the signed-in state.</p>
+          </form>
+          <div class="auth-success" id="auth-success" hidden><span class="success-mark"><svg class="icon"><use href="#i-check"></use></svg></span><h3>You’re in the demo.</h3><p>Your profile is active for this browser session. No password was stored.</p><button class="button button-green button-full" id="auth-success-close">Explore PUSHPAK <svg class="icon"><use href="#i-arrow"></use></svg></button></div>
+        </div>
+      </section>
+    </div>
+
+    <div class="modal-backdrop" id="action-modal" hidden>
+      <section class="dialog action-dialog" role="dialog" aria-modal="true" aria-labelledby="action-title">
+        <button class="modal-close icon-button" data-close-modal aria-label="Close"><svg class="icon"><use href="#i-close"></use></svg></button>
+        <div class="action-dialog-aside"><span class="dialog-brand-mark"><svg class="icon"><use href="#i-route"></use></svg></span><span class="section-kicker">PUSHPAK · DEMO WORKFLOW</span><h2 id="action-aside-title">Make the next move.</h2><p id="action-aside-copy">A preview of how PUSHPAK can help your goods find their way.</p><div class="dialog-route-decoration"><span></span><span></span><span></span><svg class="icon"><use href="#i-truck"></use></svg></div><small>Sample activity only. Nothing is booked or published.</small></div>
+        <div class="action-dialog-content"><div class="action-dialog-heading"><span class="section-kicker" id="action-kicker">GET STARTED</span><h3 id="action-title">Tell us a little more.</h3><p id="action-description">Share a few details to preview this flow.</p></div>
+          <form id="transport-form" class="workflow-form" hidden><div class="form-two"><label>Pickup location<input name="pickup" placeholder="e.g. Rajahmundry" required /></label><label>Destination<input name="destination" placeholder="e.g. Hyderabad" required /></label></div><div class="form-two"><label>Goods type<input name="goods" placeholder="e.g. Rice bags" required /></label><label>Approx. weight<select name="weight"><option>Up to 3 tonnes</option><option>3–8 tonnes</option><option>8–14 tonnes</option><option>More than 14 tonnes</option></select></label></div><div class="form-two"><label>Vehicle needed<select name="vehicle"><option>Open truck</option><option>Mini truck</option><option>Container truck</option><option>Refrigerated vehicle</option></select></label><label>Loading date<input name="date" type="date" required /></label></div><button class="button button-green button-full" type="submit">See demo matches <svg class="icon"><use href="#i-arrow"></use></svg></button></form>
+          <form id="sell-form" class="workflow-form" hidden><label>Product name<input name="product" placeholder="e.g. Fresh paddy" required /></label><div class="form-two"><label>Category<select name="category"><option>Produce</option><option>Grains</option><option>Materials</option></select></label><label>Available quantity<input name="quantity" placeholder="e.g. 2 tonnes" required /></label></div><div class="form-two"><label>Price per unit<input name="price" type="number" min="1" placeholder="₹" required /></label><label>Location<input name="location" placeholder="Town or district" required /></label></div><label class="photo-upload">Add a product photo <input name="photo" type="file" accept="image/*" /><span>Choose an image from your device (preview only)</span></label><button class="button button-green button-full" type="submit">Preview my listing <svg class="icon"><use href="#i-arrow"></use></svg></button></form>
+          <div class="workflow-success" id="workflow-success" hidden><span class="success-mark"><svg class="icon"><use href="#i-check"></use></svg></span><h3 id="workflow-success-title">Demo request created</h3><p id="workflow-success-message">This is a preview only. No real booking or listing was sent.</p><button class="button button-dark button-full" id="workflow-done">Done <svg class="icon"><use href="#i-arrow"></use></svg></button></div>
+        </div>
+      </section>
+    </div>
+
+    <div class="modal-backdrop" id="dashboard-modal" hidden>
+      <section class="dialog dashboard-dialog" role="dialog" aria-modal="true" aria-labelledby="dashboard-title">
+        <button class="modal-close icon-button" data-close-modal aria-label="Close dashboard"><svg class="icon"><use href="#i-close"></use></svg></button>
+        <aside class="dashboard-rail">
+          <a class="brand dashboard-brand" href="#home"><span class="brand-mark"><svg class="icon"><use href="#i-route"></use></svg></span><span class="brand-word">PUSHPAK<span class="brand-period">.</span><small>DEMO WORKSPACE</small></span></a>
+          <div class="dashboard-user"><span class="dashboard-avatar" id="dashboard-avatar">P</span><span><strong id="dashboard-user-name">Demo member</strong><small id="dashboard-user-role">Demo account</small></span></div>
+          <span class="rail-label">MY WORKSPACE</span>
+          <nav class="dashboard-nav" aria-label="Demo dashboard sections">
+            <button class="active" data-dashboard-view="overview"><span>◫</span> Overview</button>
+            <button data-dashboard-view="orders"><span>▤</span> My orders</button>
+            <button data-dashboard-view="listings"><span>▧</span> My listings</button>
+            <button data-dashboard-view="transport"><span>↗</span> My transport</button>
+            <button data-dashboard-view="loads"><span>⌁</span> My loads</button>
+            <button data-dashboard-view="payments"><span>₹</span> Payments</button>
+            <button data-dashboard-view="documents"><span>▣</span> Documents</button>
+          </nav>
+          <span class="rail-label rail-label-bottom">BUSINESS TOOLS</span>
+          <nav class="dashboard-nav dashboard-nav-secondary" aria-label="Business demo sections">
+            <button data-dashboard-view="business"><span>▦</span> Business / exports</button>
+            <button data-dashboard-view="operations"><span>⚙</span> Operations preview</button>
+          </nav>
+          <div class="rail-demo-note"><span class="status-dot"></span> DEMO DATA ONLY</div>
+        </aside>
+        <div class="dashboard-main">
+          <div class="dashboard-topbar"><span><span class="dashboard-breadcrumb">PUSHPAK</span> / <span id="dashboard-page-label">Overview</span></span><span class="dashboard-demo-pill"><span class="status-dot"></span> PREVIEW MODE</span></div>
+          <div class="dashboard-view" id="dashboard-view" aria-live="polite"></div>
+        </div>
+      </section>
+    </div>
+
+    <nav class="mobile-tab-bar" aria-label="Phone navigation">
+      <a class="mobile-tab active" href="#home" data-mobile-tab aria-current="page"><svg class="icon"><use href="#i-home"></use></svg><span>Home</span></a>
+      <a class="mobile-tab" href="#marketplace" data-mobile-tab><svg class="icon"><use href="#i-box"></use></svg><span>Goods</span></a>
+      <a class="mobile-tab" href="#transport" data-mobile-tab><svg class="icon"><use href="#i-truck"></use></svg><span>Move</span></a>
+      <button class="mobile-tab" type="button" data-mobile-tab data-mobile-profile aria-label="Open profile"><svg class="icon"><use href="#i-user"></use></svg><span>Profile</span></button>
+    </nav>
+    <div class="dashboard-toast" id="toast" role="status" aria-live="polite"><span class="toast-icon"><svg class="icon"><use href="#i-check"></use></svg></span><span id="toast-message"></span><button id="toast-close" aria-label="Dismiss">×</button></div>
+    <script src="app.js" defer></script>
+  </body>
+</html>
